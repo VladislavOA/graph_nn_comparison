@@ -205,6 +205,11 @@ cython_debug/
 # Temporary file for partial code execution
 tempCodeRunnerFile.py
 
+# Downloaded PyG datasets and generated executed notebook
+data/amazon_ratings/
+data/roman_empire/
+results/*executed.ipynb
+
 # Ruff stuff:
 .ruff_cache/
 
