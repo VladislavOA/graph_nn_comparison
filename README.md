@@ -52,7 +52,7 @@ midway milestone.
 
 PyTorch Geometric downloads Planetoid and heterophilous graph datasets to `data/` on
 first use. The notebooks fix random seeds; CPU sparse operations and package builds
-can still cause small platform-dependent numerical differences.
+can still cause small platform-dependent numerical differences
 
 ## Experiment outline
 
@@ -68,7 +68,7 @@ can still cause small platform-dependent numerical differences.
   only, so equal candidate counts are not equal compute or search capacity.
 * Synthetic CSBM: a five-point edge-homophily sweep. Its class-conditional features
   are highly predictive, so the feature-only models reach ceiling accuracy; interpret
-  this as a pipeline sanity check, not as evidence for graph utility.
+  this as a pipeline sanity check, not as evidence for graph utility
 
 ## Latest rerun results
 
@@ -88,6 +88,7 @@ models on Amazon-ratings are at its 36.79% majority-class baseline. In the CSBM
 sweep, SGC K=0 scores 100% and MLP is near 99–100%, so that experiment cannot
 isolate graph utility. See the [full report](report.md) for confidence intervals,
 variance estimates, and interpretation.
+
 
 ## References and implementation provenance
 
